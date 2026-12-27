@@ -121,11 +121,11 @@
     "spectral": {
       "flake": false,
       "locked": {
-        "lastModified": 1780993943,
-        "narHash": "sha256-GOVlpf4iFzlQbQmeDVGmaxpB4MvDVEMolgbci/0Hkwg=",
+        "lastModified": 1797842359,
+        "narHash": "sha256-glNIq4ma9yAuw6Vo36JLEXeFjuc51rtW/ZQ6bShH1kk=",
         "owner": "stoplightio",
         "repo": "spectral",
-        "rev": "a7ac8491b3bab4a71bccf523ad53c7a7fbdb5d96",
+        "rev": "281fe02a654e7271528cb010f0db3a0970579697",
         "type": "github"
       },
       "original": {
